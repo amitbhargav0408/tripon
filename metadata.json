@@ -1,0 +1,5 @@
+{
+  "name": "TripsON - AI Travel Planner",
+  "description": "An intelligent, AI-powered travel planning web app that generates personalized day-by-day itineraries based on user preferences. Features include destination details, route optimization on a map, and a clean, user-friendly interface.",
+  "requestFramePermissions": []
+}
